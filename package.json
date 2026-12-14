@@ -42,9 +42,9 @@
     "test:watch": "vitest"
   },
   "devDependencies": {
-    "@types/node": "^24.2.0",
+    "@types/node": "^24.19.5",
     "typescript": "^5.9.2",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.12"
   },
   "patchedDependencies": {
     "@mariozechner/pi-coding-agent@0.73.1": "patches/@mariozechner%2Fpi-coding-agent@0.73.1.patch",

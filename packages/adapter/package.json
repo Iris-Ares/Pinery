@@ -59,13 +59,13 @@
     "node": ">=22.13"
   },
   "dependencies": {
-    "@clack/prompts": "^1.0.0",
-    "@larksuiteoapi/node-sdk": "^1.72.0",
+    "@clack/prompts": "^1.9.0",
+    "@larksuiteoapi/node-sdk": "^1.78.0",
     "@pinery/core": "workspace:*",
     "@pinery/lark-fetch": "workspace:*",
     "@pinery/runner-pi": "workspace:*",
     "@pinery/skills": "workspace:*",
-    "commander": "^15.0.0",
-    "yaml": "^2.9.0"
+    "commander": "^15.1.0",
+    "yaml": "^2.9.1"
   }
 }

@@ -236,7 +236,7 @@ async function promptModelConfig(): Promise<{ model: ModelSection; envVars: stri
 
 const req = (v: string | undefined): string | undefined => (v && v.trim() ? undefined : "必填");
 
-async function ask<T>(value: Promise<T | symbol>): Promise<T> {
+async function ask<T>(value: Promise<T | typeof p.CANCEL_SYMBOL>): Promise<T> {
   const v = await value;
   if (p.isCancel(v)) {
     p.cancel("已取消");

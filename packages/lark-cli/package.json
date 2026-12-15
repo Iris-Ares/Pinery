@@ -22,7 +22,7 @@
     "node": ">=22.13"
   },
   "dependencies": {
-    "@larksuiteoapi/node-sdk": "^1.72.0",
-    "commander": "^15.0.0"
+    "@larksuiteoapi/node-sdk": "^1.78.0",
+    "commander": "^15.1.0"
   }
 }

@@ -36,6 +36,6 @@
     "@mariozechner/pi-coding-agent": "^0.73.1",
     "@pinery/core": "workspace:*",
     "@pinery/skills": "workspace:*",
-    "typebox": "^1.1.24"
+    "typebox": "^1.4.9"
   }
 }
